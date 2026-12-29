@@ -1,0 +1,31 @@
+{
+  "duration": 6,
+  "characters": [
+    {
+      "id": "traveler",
+      "description": "Teal coat, amber scarf, dark trousers; same wardrobe throughout."
+    }
+  ],
+  "shots": [
+    {
+      "id": "establish",
+      "start": 0,
+      "end": 3,
+      "camera": "wide dolly left",
+      "characters": [
+        "traveler"
+      ],
+      "action": "A traveler approaches a bridge."
+    },
+    {
+      "id": "reveal",
+      "start": 3,
+      "end": 6,
+      "camera": "slow push in",
+      "characters": [
+        "traveler"
+      ],
+      "action": "Traveler stops and looks toward the mountains."
+    }
+  ]
+}

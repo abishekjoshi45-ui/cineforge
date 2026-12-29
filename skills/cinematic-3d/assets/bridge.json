@@ -1,0 +1,23 @@
+{
+  "width": 360,
+  "height": 640,
+  "fps": 24,
+  "duration": 5,
+  "camera_start": [
+    9,
+    -17,
+    8
+  ],
+  "camera_end": [
+    5,
+    -10,
+    5
+  ],
+  "target": [
+    0,
+    1,
+    1.8
+  ],
+  "coat": "#117e85",
+  "scarf": "#e8aa52"
+}

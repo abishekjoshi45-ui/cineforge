@@ -1,0 +1,20 @@
+{
+  "name": "cineforge",
+  "description": "Open-source Agent Skills for cinematic 3D animation, storyboards, camera movement and local video preview rendering with Python and FFmpeg.",
+  "topics": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "3d-animation",
+    "cinematic-animation",
+    "storyboarding",
+    "video-generation",
+    "ffmpeg",
+    "python",
+    "previsualization",
+    "open-source"
+  ],
+  "homepage": "https://abishekjoshi45-ui.github.io/cineforge/",
+  "visibility": "public (review before publishing)",
+  "default_branch": "main"
+}
